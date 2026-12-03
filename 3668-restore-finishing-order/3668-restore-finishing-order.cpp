@@ -1,17 +1,13 @@
 class Solution {
 public:
     vector<int> recoverOrder(vector<int>& order, vector<int>& friends) {
-        map<int,int> mp;
-        vector<int> ans;
-        for(int x : friends) {
-            mp[x]++;
-        }
-        for(int x : order) {
-            if(mp.contains(x)) {
-                ans.push_back(x);
+        unordered_set<int> st(friends.begin(), friends.end());
+        vector<int> result;
+        for (int num : order) {
+            if (st.count(num)) {
+                result.push_back(num);
             }
         }
-        return ans;
-
+        return result;
     }
 };
