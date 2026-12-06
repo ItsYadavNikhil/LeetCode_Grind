@@ -113,6 +113,7 @@ Solving and Documenting my LeetCode Journey
 | [0525-contiguous-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0645-set-mismatch) |
+| [0771-jewels-and-stones](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0771-jewels-and-stones) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0923-3sum-with-multiplicity](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0923-3sum-with-multiplicity) |
 | [0930-binary-subarrays-with-sum](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0930-binary-subarrays-with-sum) |
@@ -297,6 +298,7 @@ Solving and Documenting my LeetCode Journey
 | [0474-ones-and-zeroes](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0474-ones-and-zeroes) |
 | [0520-detect-capital](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0771-jewels-and-stones](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0796-rotate-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2000-reverse-prefix-of-word) |
