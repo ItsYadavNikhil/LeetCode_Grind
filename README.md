@@ -92,6 +92,7 @@ Solving and Documenting my LeetCode Journey
 | [3689-maximum-total-subarray-value-i](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3689-maximum-total-subarray-value-i) |
 | [3731-find-missing-elements](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -337,6 +338,7 @@ Solving and Documenting my LeetCode Journey
 | [2778-sum-of-squares-of-special-elements](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Queue
 |  |
 | ------- |
