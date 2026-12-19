@@ -77,6 +77,7 @@ Solving and Documenting my LeetCode Journey
 | [1748-sum-of-unique-elements](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1929-concatenation-of-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -206,6 +207,7 @@ Solving and Documenting my LeetCode Journey
 | [0969-pancake-sorting](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0977-squares-of-a-sorted-array) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1508-range-sum-of-sorted-subarray-sums) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2000-reverse-prefix-of-word) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/3794-reverse-string-prefix) |
@@ -304,6 +306,7 @@ Solving and Documenting my LeetCode Journey
 | [0771-jewels-and-stones](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0796-rotate-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2000-reverse-prefix-of-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/2390-removing-stars-from-a-string) |
