@@ -14,6 +14,7 @@ Solving and Documenting my LeetCode Journey
 | [0033-search-in-rotated-sorted-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0037-sudoku-solver) |
+| [0042-trapping-rain-water](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0051-n-queens) |
@@ -192,6 +193,7 @@ Solving and Documenting my LeetCode Journey
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0141-linked-list-cycle) |
@@ -216,6 +218,7 @@ Solving and Documenting my LeetCode Journey
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0055-jump-game) |
@@ -475,6 +478,7 @@ Solving and Documenting my LeetCode Journey
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0907-sum-of-subarray-minimums) |
@@ -506,6 +510,7 @@ Solving and Documenting my LeetCode Journey
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0907-sum-of-subarray-minimums) |
 ## Backtracking
