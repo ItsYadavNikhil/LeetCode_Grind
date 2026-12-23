@@ -24,6 +24,7 @@ Solving and Documenting my LeetCode Journey
 | [0064-minimum-path-sum](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0078-subsets) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0169-majority-element) |
@@ -479,6 +480,7 @@ Solving and Documenting my LeetCode Journey
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0084-largest-rectangle-in-histogram) |
 | [0234-palindrome-linked-list](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0907-sum-of-subarray-minimums) |
@@ -511,6 +513,7 @@ Solving and Documenting my LeetCode Journey
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0907-sum-of-subarray-minimums) |
 ## Backtracking
@@ -704,4 +707,8 @@ Solving and Documenting my LeetCode Journey
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0374-guess-number-higher-or-lower) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ItsYadavNikhil/LeetCode_Grind/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
