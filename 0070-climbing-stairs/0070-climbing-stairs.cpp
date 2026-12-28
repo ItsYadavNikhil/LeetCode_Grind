@@ -1,14 +1,12 @@
-// Using Two Pointer
-
 class Solution {
 public:
     int climbStairs(int n) {
-        int first = 1, second = 1, third = 0;
+        vector<int> dp(n+1,0);
+        dp[0] = 1;
+        dp[1] = 1;
         for(int i = 2; i<=n; i++) {
-            third = first + second;
-            first = second;
-            second = third;
+            dp[i] = dp[i-1] + dp[i-2];
         }
-        return second;
+        return dp[n];
     }
 };
